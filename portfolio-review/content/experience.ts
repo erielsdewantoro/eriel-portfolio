@@ -4,8 +4,14 @@ export type ExperienceEntry = {
   roleId?: string;
   period: string;
   periodId?: string;
-  description?: string;
-  descriptionId?: string;
+  contextLabel: string;
+  contextLabelId: string;
+  context: string;
+  contextId: string;
+  divisionLabel: string;
+  divisionLabelId: string;
+  division: string;
+  divisionId: string;
   bullets: string[];
   bulletsId?: string[];
   /** Photos under /public. One photo stays as a single feature image; multiple photos become a gallery. */
@@ -25,10 +31,18 @@ export const experience: ExperienceEntry[] = [
     roleId: "Operasional Komunitas & Hubungan Anggota",
     period: "July 2024 - August 2026",
     periodId: "Juli 2024 - Agustus 2026",
-    description:
-      "An amateur tennis community in Jakarta that makes the sport more accessible through digitally coordinated activities for players from beginner to intermediate levels. In Community Operations & Member Relations, I supported daily session delivery, venue and coach coordination, member communication, and activities that help members connect.",
-    descriptionId:
-      "Komunitas tenis amatir di Jakarta yang memperluas akses olahraga tenis melalui kegiatan terkoordinasi secara digital bagi pemain dari tingkat pemula hingga menengah. Di Divisi Operasional Komunitas & Hubungan Anggota, saya mendukung pelaksanaan sesi rutin, koordinasi lapangan dan pelatih, komunikasi anggota, serta kegiatan yang mempererat hubungan antaranggota.",
+    contextLabel: "About the community",
+    contextLabelId: "Tentang komunitas",
+    context:
+      "Tennis Circle Jakarta (Tennis Circle JKT) is a modern amateur sports community in Jakarta, working across sports entertainment and community management. It aims to make tennis more inclusive, support a healthy sports environment, and offer digitally coordinated programs for the urban lifestyle and active players from beginner and upper-beginner to intermediate levels.",
+    contextId:
+      "Tennis Circle Jakarta (Tennis Circle JKT) adalah komunitas olahraga amatir modern di Jakarta yang bergerak di bidang sports entertainment dan manajemen komunitas. Komunitas ini bertujuan mempopulerkan tenis secara inklusif, menyediakan ekosistem olahraga yang sehat, serta menghadirkan program terkoordinasi secara digital untuk gaya hidup urban dan pemain aktif dari tingkat newbie, upper beginner, hingga intermediate.",
+    divisionLabel: "Division",
+    divisionLabelId: "Fungsi divisi",
+    division:
+      "Community Operations & Member Relations handled day-to-day activity delivery and participant engagement. The team coordinated venues, class schedules, and coaches; communicated with hundreds of active members; and organized welcoming on-court activities that supported member retention and connections across the community.",
+    divisionId:
+      "Divisi Operasional Komunitas & Hubungan Anggota menangani pelaksanaan kegiatan harian dan keterlibatan peserta. Divisi ini mengoordinasikan venue, jadwal kelas, dan pelatih; menjaga komunikasi dengan ratusan anggota aktif; serta merancang kegiatan lapangan yang nyaman untuk mendukung loyalitas dan hubungan antaranggota.",
     images: [
       {
         src: "/images/experience/tennis-circle.jpeg",
@@ -57,10 +71,18 @@ export const experience: ExperienceEntry[] = [
     role: "Public Relations Intern",
     roleId: "Magang Hubungan Masyarakat",
     period: "Dec 2025 – Feb 2026",
-    description:
-      "A local office of Indonesia’s Ministry of Religious Affairs serving communities in Bekasi City. As a Public Relations Intern, I supported public and internal communications, digital content, activity documentation, official information, and event operations.",
-    descriptionId:
-      "Kantor wilayah Kementerian Agama Republik Indonesia yang melayani masyarakat di Kota Bekasi. Sebagai Magang Hubungan Masyarakat, saya mendukung komunikasi publik dan internal, konten digital, dokumentasi kegiatan, informasi resmi, serta operasional acara.",
+    contextLabel: "About the institution",
+    contextLabelId: "Tentang instansi",
+    context:
+      "The Bekasi City Office is a regional government office under Indonesia’s Ministry of Religious Affairs. It provides religious services, guidance, and community support in Bekasi City, with responsibilities that include public information, interfaith harmony, and public accountability.",
+    contextId:
+      "Kementerian Agama Kota Bekasi merupakan instansi vertikal di bawah Kementerian Agama Republik Indonesia yang memberikan pelayanan, bimbingan, dan pembinaan keagamaan bagi masyarakat Kota Bekasi. Instansi ini juga menjalankan tanggung jawab terkait keterbukaan informasi, kerukunan antarumat beragama, dan akuntabilitas publik.",
+    divisionLabel: "Public relations function",
+    divisionLabelId: "Fungsi hubungan masyarakat",
+    division:
+      "The Public Relations unit supported strategic public and internal communications and the institution’s public image. Its work included responding to information issues, maintaining official social media and website channels, documenting official activities, and preparing reports and news releases for the public and media.",
+    divisionId:
+      "Unit Hubungan Masyarakat mendukung komunikasi strategis publik dan internal serta citra instansi. Fungsinya mencakup penanganan isu informasi, pengelolaan media sosial dan website resmi, dokumentasi kegiatan kedinasan, serta penyusunan laporan dan rilis berita untuk masyarakat dan media.",
     images: [
       {
         src: "/images/experience/kemenag.jpeg",
