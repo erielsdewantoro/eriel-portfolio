@@ -89,6 +89,70 @@ export const projects: Project[] = [
     needsConfirmation: ["CV ROC-AUC (0.9813) differs from earlier portfolio draft (0.9822); thesis source of truth should be checked before publishing the detailed metric"],
   },
 
+  {
+    slug: "grocery-discount-effectiveness",
+    title: "Discount Effectiveness and Revenue Leakage in Grocery Retail Transactions",
+    status: "published",
+    featured: true,
+    categories: ["data-bi"],
+    cardDescription:
+      "Reviews grocery sales and discounts, customer purchase frequency, and transaction records that need verification.",
+    resultLine:
+      "Across 1,967 normal rows, the weighted discount rate is 9.68%; 13 additional rows are separated for audit review.",
+    techTags: ["Python", "Pandas", "Streamlit", "Tableau"],
+    thumbnail: "/images/projects/grocery-discount-effectiveness/tableau_1.png",
+    thumbnailAlt: "Tableau dashboard overview of grocery sales and discount patterns",
+    links: {
+      github: "https://github.com/erielsdewantoro/grocery-discount-effectiveness",
+      demo: "https://public.tableau.com/app/profile/eriel.s.dewantoro/viz/RetailMarginDiscountEffectivenessDashboard/Halaman1-SalesDiscountOverview_",
+    },
+    recruiterSummary:
+      "A bilingual Streamlit application and Tableau Public dashboard analyzing 1,980 grocery transaction rows. It separates 1,967 normal sales rows from 13 records for audit review, with monthly trends, store and category comparisons, loyalty correlations, and customer-frequency segments.",
+    technicalSummary:
+      "The weighted discount rate is total discounts divided by total pre-discount sales. It is 9.68% across normal rows. The 13 audit rows show 15.64 in indicated excess discount, which needs transaction-level verification and is not proof of loss. The dataset has no cost data, so profit margin is not measured; correlations are descriptive and do not establish causality.",
+    caseStudy: {
+      plainOpening:
+        "This project makes grocery discount and sales patterns easier to review. It separates regular sales from transaction records that may need checking and presents the findings in an Indonesian and English app.",
+      problem:
+        "Sales summaries can hide whether discounts vary by month, store, or product category. Some rows also show discounts above their pre-discount value and need to be checked against source transaction records.",
+      whatIDid:
+        "I prepared a cleaned dataset, built a bilingual Streamlit app with date, store, and category filters, and published a companion Tableau dashboard. The app compares monthly discounts and net sales, summarizes store and category results, examines discount rates alongside loyalty points, and lists audit rows separately.",
+      resultPlain:
+        "Normal sales total 82,052.95 after 8,797.22 in discounts, with a weighted discount rate of 9.68%. Thirteen rows show 15.64 in indicated excess discount. Those rows are signals to verify, not evidence of a realized loss.",
+      technicalDetail:
+        "The analysis uses 1,980 rows from the Grocery Store Sales dataset. It excludes 13 rows flagged by a negative final amount or a discount above the pre-discount amount from normal-sales summaries. Customer frequency is calculated across all source rows; customer net values and average discount rates use normal rows. Pearson correlation between discount rate and loyalty points is -0.033 and Spearman correlation is -0.051. Product categories are derived from product names because source aisle values are inconsistent.",
+      limitations: [
+        "The dataset has no cost fields, so profit and actual profit margin cannot be calculated.",
+        "There is no transaction ID, so a row cannot be confirmed as a complete transaction.",
+        "The data has no currency unit.",
+        "August 2025 is partial, with only 9 rows.",
+        "Customer repeat status uses ID frequency and is not cohort-based retention analysis.",
+        "Correlations and group comparisons are descriptive and do not demonstrate cause and effect.",
+      ],
+      futureImprovements: [
+        "Verify the 13 flagged records against transaction-system records and review discount validation rules.",
+        "Review discount rates by store and category alongside net sales before changing promotion rules.",
+      ],
+      visualEvidence: [
+        {
+          src: "/images/projects/grocery-discount-effectiveness/tableau_1.png",
+          alt: "Tableau overview with grocery sales metrics, monthly trends, and comparisons by store and product category",
+          caption: "Figure 1. Grocery sales and discount overview in Tableau Public.",
+        },
+        {
+          src: "/images/projects/grocery-discount-effectiveness/tableau_2.png",
+          alt: "Tableau views of discount audit records and customer purchase frequency",
+          caption: "Figure 2. Audit review and customer purchase-frequency views in Tableau Public.",
+        },
+      ],
+    },
+    seo: {
+      title: "Grocery Discount Effectiveness — Eriel Setiawan Dewantoro",
+      description:
+        "A bilingual Streamlit and Tableau analysis of grocery discounts, net sales, customer patterns, and transaction records for review.",
+    },
+  },
+
   // ---------------------------------------------------------------
   // WTA TENNIS MATCH ANALYTICS
   // ---------------------------------------------------------------

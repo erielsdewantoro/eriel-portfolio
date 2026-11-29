@@ -2,6 +2,45 @@ import type { ProjectTranslation } from "@/lib/types";
 
 /** Plain-language Indonesian copy for published/private project pages. */
 export const projectTranslationsId: Record<string, ProjectTranslation> = {
+  "grocery-discount-effectiveness": {
+    title: "Analisis Efektivitas Diskon dan Kebocoran Pendapatan pada Transaksi Ritel Grocery",
+    cardDescription:
+      "Meninjau penjualan dan diskon grocery, frekuensi pembelian pelanggan, serta catatan transaksi yang perlu diverifikasi.",
+    resultLine:
+      "Dari 1.967 baris normal, rasio diskon tertimbang sebesar 9,68%; 13 baris lainnya dipisahkan untuk pemeriksaan audit.",
+    recruiterSummary:
+      "Aplikasi Streamlit bilingual dan dashboard Tableau Public untuk menganalisis 1.980 baris transaksi grocery. Analisis memisahkan 1.967 baris penjualan normal dan 13 catatan untuk pemeriksaan audit, serta menyajikan tren bulanan, perbandingan gerai dan kategori, korelasi poin loyalitas, dan segmen frekuensi pelanggan.",
+    technicalSummary:
+      "Rasio diskon tertimbang dihitung dari total diskon dibagi total nilai sebelum diskon. Nilainya 9,68% pada baris normal. Tiga belas baris audit menunjukkan kelebihan diskon terindikasi sebesar 15,64; nilai ini perlu diverifikasi pada catatan transaksi dan bukan bukti kerugian. Dataset tidak memuat biaya sehingga margin laba tidak diukur. Korelasi bersifat deskriptif dan tidak membuktikan sebab-akibat.",
+    caseStudy: {
+      plainOpening:
+        "Proyek ini memudahkan pembaca meninjau pola penjualan dan diskon grocery. Aplikasi memisahkan penjualan normal dari catatan transaksi yang perlu diperiksa, lalu menyajikan hasil dalam Bahasa Indonesia dan Inggris.",
+      problem:
+        "Ringkasan penjualan dapat menyembunyikan perbedaan diskon menurut bulan, gerai, atau kategori produk. Beberapa baris juga mencatat diskon melebihi nilai sebelum diskon sehingga perlu dicocokkan dengan catatan transaksi sumber.",
+      whatIDid:
+        "Saya menyiapkan dataset bersih, membuat aplikasi Streamlit bilingual dengan filter tanggal, gerai, dan kategori, serta menyusun dashboard Tableau pendamping. Aplikasi membandingkan tren diskon bulanan dan penjualan bersih, merangkum hasil gerai dan kategori, membandingkan rasio diskon dengan poin loyalitas, serta memisahkan baris audit.",
+      resultPlain:
+        "Penjualan bersih pada baris normal berjumlah 82.052,95 setelah diskon 8.797,22, dengan rasio diskon tertimbang 9,68%. Tiga belas baris menunjukkan kelebihan diskon terindikasi sebesar 15,64. Baris tersebut perlu diverifikasi dan bukan bukti kerugian yang telah terjadi.",
+      technicalDetail:
+        "Analisis menggunakan 1.980 baris dari Grocery Store Sales Dataset. Tiga belas baris dengan nilai akhir negatif atau diskon melebihi nilai sebelum diskon dikeluarkan dari ringkasan penjualan normal. Frekuensi pelanggan dihitung pada semua baris sumber; nilai bersih dan rata-rata rasio diskon pelanggan dihitung dari baris normal. Korelasi Pearson antara rasio diskon dan poin loyalitas sebesar -0,033, sedangkan Spearman -0,051. Kategori produk diturunkan dari nama produk karena nilai aisle pada sumber tidak konsisten.",
+      limitations: [
+        "Dataset tidak memiliki data biaya, sehingga laba dan margin laba aktual tidak dapat dihitung.",
+        "Tidak ada ID transaksi, sehingga satu baris belum tentu dapat dipastikan sebagai satu transaksi utuh.",
+        "Data tidak mencantumkan satuan mata uang.",
+        "Agustus 2025 hanya mencakup sebagian bulan, dengan 9 baris.",
+        "Status pelanggan berulang dihitung dari frekuensi ID, bukan analisis retensi berbasis cohort.",
+        "Korelasi dan perbandingan kelompok bersifat deskriptif dan tidak menunjukkan sebab-akibat.",
+      ],
+      futureImprovements: [
+        "Cocokkan 13 catatan yang ditandai dengan data sistem transaksi dan tinjau aturan validasi diskon.",
+        "Tinjau rasio diskon per gerai dan kategori bersama penjualan bersih sebelum mengubah aturan promosi.",
+      ],
+      visualEvidenceCaptions: [
+        "Gambar 1. Ringkasan penjualan dan diskon grocery pada Tableau Public.",
+        "Gambar 2. Tampilan pemeriksaan audit dan frekuensi pembelian pelanggan pada Tableau Public.",
+      ],
+    },
+  },
   "jakarta-ispu-classification": {
     title: "Klasifikasi ISPU Jakarta",
     cardDescription: "Menganalisis data kualitas udara Jakarta untuk mengenali hari ketika polusi masuk kategori tidak sehat atau lebih buruk.",
