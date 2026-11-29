@@ -26,6 +26,11 @@ export function ExperienceSection() {
                     <p className="eyebrow text-[var(--color-accent)]"><LocalizedText en={entry.period} id={entry.periodId ?? entry.period} /></p>
                     <h3 className="mt-2 text-[22px] md:text-[26px]">{entry.organization}</h3>
                     <p className="mt-1 text-[15.5px] font-semibold text-[var(--color-text-secondary)]"><LocalizedText en={entry.role} id={entry.roleId ?? entry.role} /></p>
+                    {entry.description && (
+                      <p className="mt-4 text-[15px] leading-[1.7] text-[var(--color-text-secondary)]">
+                        <LocalizedText en={entry.description} id={entry.descriptionId ?? entry.description} />
+                      </p>
+                    )}
                     <ul className="mt-5 flex list-disc flex-col gap-2.5 pl-5 text-[15px] leading-[1.7] text-[var(--color-text-secondary)] marker:text-[var(--color-accent)]">
                       {entry.bullets.map((b, j) => (
                         <li key={j}><LocalizedText en={b} id={entry.bulletsId?.[j] ?? b} /></li>

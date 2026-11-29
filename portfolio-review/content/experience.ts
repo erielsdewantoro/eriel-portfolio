@@ -4,6 +4,8 @@ export type ExperienceEntry = {
   roleId?: string;
   period: string;
   periodId?: string;
+  description?: string;
+  descriptionId?: string;
   bullets: string[];
   bulletsId?: string[];
   /** Photos under /public. One photo stays as a single feature image; multiple photos become a gallery. */
@@ -18,11 +20,15 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    organization: "Tennis Circle Jakarta",
+    organization: "Tennis Circle Jakarta (Tennis Circle JKT)",
     role: "Community Operations & Member Relations",
     roleId: "Operasional Komunitas & Hubungan Anggota",
     period: "July 2024 - August 2026",
     periodId: "Juli 2024 - Agustus 2026",
+    description:
+      "An amateur tennis community in Jakarta that makes the sport more accessible through digitally coordinated activities for players from beginner to intermediate levels. In Community Operations & Member Relations, I supported daily session delivery, venue and coach coordination, member communication, and activities that help members connect.",
+    descriptionId:
+      "Komunitas tenis amatir di Jakarta yang memperluas akses olahraga tenis melalui kegiatan terkoordinasi secara digital bagi pemain dari tingkat pemula hingga menengah. Di Divisi Operasional Komunitas & Hubungan Anggota, saya mendukung pelaksanaan sesi rutin, koordinasi lapangan dan pelatih, komunikasi anggota, serta kegiatan yang mempererat hubungan antaranggota.",
     images: [
       {
         src: "/images/experience/tennis-circle.jpeg",
@@ -34,14 +40,16 @@ export const experience: ExperienceEntry[] = [
       },
     ],
     bullets: [
-      "Coordinated weekly tennis activities across several courts for about 150 members, managing sign-ups, schedules, member updates, and follow-ups.",
-      "Organized club tournaments, practice matches, and partner events, from preparation through event-day coordination.",
-      "Worked with Dunlop, Wardah, and La Roche-Posay on brand events, arranging court activities by skill level.",
+      "Led weekly play sessions for 150+ active members across Jakarta courts and managed digital registration, schedules, and participant communication.",
+      "Coordinated court readiness, coach availability, balls, and ball crew; hosted sessions on court and kept player rotations fair and on schedule.",
+      "Led end-to-end planning, budgeting, and on-site delivery for inter-club tournaments, joint practice sessions, and community events.",
+      "Delivered on-court brand activations with Dunlop, Wardah, and La Roche-Posay, including product support and classes matched to participants’ skill levels.",
     ],
     bulletsId: [
-      "Mengoordinasikan kegiatan tenis mingguan di beberapa lapangan untuk sekitar 150 anggota, termasuk pendaftaran, jadwal, informasi kegiatan, dan tindak lanjut.",
-      "Mengelola turnamen antarklub, latihan bersama, dan acara mitra, mulai dari persiapan hingga pelaksanaan.",
-      "Bekerja sama dengan Dunlop, Wardah, dan La Roche-Posay dalam acara brand serta mengatur kelas tenis sesuai tingkat kemampuan.",
+      "Memimpin sesi main bersama mingguan untuk 150+ anggota aktif di berbagai lapangan Jakarta serta mengelola pendaftaran digital, jadwal, dan komunikasi peserta.",
+      "Mengoordinasikan kesiapan lapangan, ketersediaan pelatih, bola, dan ballboy; menjadi host di lapangan serta menjaga rotasi bermain tetap adil dan tepat waktu.",
+      "Memimpin perencanaan, penyusunan anggaran, dan pelaksanaan di lapangan untuk turnamen antarklub, latihan bersama, dan acara komunitas.",
+      "Menjalankan aktivasi merek di lapangan bersama Dunlop, Wardah, dan La Roche-Posay, termasuk dukungan produk dan kelas sesuai tingkat kemampuan peserta.",
     ],
   },
   {
@@ -49,6 +57,10 @@ export const experience: ExperienceEntry[] = [
     role: "Public Relations Intern",
     roleId: "Magang Hubungan Masyarakat",
     period: "Dec 2025 – Feb 2026",
+    description:
+      "A local office of Indonesia’s Ministry of Religious Affairs serving communities in Bekasi City. As a Public Relations Intern, I supported public and internal communications, digital content, activity documentation, official information, and event operations.",
+    descriptionId:
+      "Kantor wilayah Kementerian Agama Republik Indonesia yang melayani masyarakat di Kota Bekasi. Sebagai Magang Hubungan Masyarakat, saya mendukung komunikasi publik dan internal, konten digital, dokumentasi kegiatan, informasi resmi, serta operasional acara.",
     images: [
       {
         src: "/images/experience/kemenag.jpeg",
@@ -56,14 +68,16 @@ export const experience: ExperienceEntry[] = [
       },
     ],
     bullets: [
-      "Helped prepare office activities and kept documents and activity records organized.",
-      "Prepared letters, internal updates, and public-information materials using Word, Excel, Canva, and CapCut.",
-      "Helped with event administration and solved basic laptop and computer problems.",
+      "Created daily digital publications, policy infographics, and religious education content using Canva, Word, and Excel.",
+      "Photographed and recorded official activities, then edited videos in CapCut for the office’s social media feed and reels.",
+      "Drafted official letters and internal memos, and organized and digitized activity records for the publication archive.",
+      "Supported the technical setup and on-site delivery of coordination meetings, seminars, and religious events, troubleshooting computer and presentation equipment when needed.",
     ],
     bulletsId: [
-      "Membantu persiapan kegiatan kantor serta merapikan dokumen dan catatan kegiatan.",
-      "Membuat surat, informasi internal, dan materi informasi publik menggunakan Word, Excel, Canva, dan CapCut.",
-      "Membantu administrasi acara dan menangani kendala dasar pada laptop atau komputer.",
+      "Membuat publikasi digital harian, infografis kebijakan, dan konten edukasi keagamaan menggunakan Canva, Word, dan Excel.",
+      "Mengambil foto dan video kegiatan kedinasan, lalu menyunting video dengan CapCut untuk feed dan reels media sosial kantor.",
+      "Menyusun draf surat resmi dan memo internal serta merapikan dan mendigitalisasi catatan kegiatan untuk arsip publikasi.",
+      "Mendukung persiapan teknis dan pelaksanaan rapat koordinasi, seminar, dan acara keagamaan serta menangani kendala komputer dan perangkat presentasi di lokasi.",
     ],
     links: [
       {
