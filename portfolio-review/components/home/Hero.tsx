@@ -37,7 +37,7 @@ export function Hero() {
               </Button>
               <LocalizedText
                 en={(
-                  <Button href="/cv/cv-eriel-en.pdf" download="Eriel-Setiawan-Dewantoro-CV-English.pdf" variant="outline">
+                  <Button href="/cv/cv-eriel-setiawan-dewantoro.pdf" download="Eriel-Setiawan-Dewantoro-CV-English.pdf" variant="outline">
                     <DownloadIcon size={16} />
                     Download CV
                   </Button>

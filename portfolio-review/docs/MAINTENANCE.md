@@ -461,4 +461,4 @@ Sebelum menyatakan update selesai, cek:
 
 ## CV downloads
 
-The English and Indonesian CV PDFs are served from public/cv/ and linked from the About section. Keep the filenames cv-eriel-en.pdf and cv-eriel-id.pdf stable, or update the download links in components/home/AboutSection.tsx.
+The English and Indonesian CV PDFs are served from public/cv/ and linked from the About and Hero sections. The current filenames are cv-eriel-setiawan-dewantoro.pdf and cv-eriel-id.pdf; update the download links in both components if these change.
