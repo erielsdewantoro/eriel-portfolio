@@ -25,11 +25,11 @@ export function AboutSection() {
               <TextLink href="/#experience"><LocalizedText en="See experience" id="Lihat pengalaman" /></TextLink>
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Button href="/cv/cv-eriel-setiawan-dewantoro.pdf" download="Eriel-Setiawan-Dewantoro-CV-English.pdf" variant="outline" className="min-h-11 px-4 py-2 text-sm">
+              <Button href="/cv/cv-eriel-setiawan.pdf" download="Eriel-Setiawan-Dewantoro-CV-English.pdf" variant="outline" className="min-h-11 px-4 py-2 text-sm">
                 <DownloadIcon size={16} />
                 <LocalizedText en="Download CV (English)" id="Unduh CV (Inggris)" />
               </Button>
-              <Button href="/cv/cv-eriel-id.pdf" download="Eriel-Setiawan-Dewantoro-CV-Bahasa-Indonesia.pdf" variant="outline" className="min-h-11 px-4 py-2 text-sm">
+              <Button href="/cv/cv-eriel-setiawan-dewantoro.pdf" download="Eriel-Setiawan-Dewantoro-CV-Bahasa-Indonesia.pdf" variant="outline" className="min-h-11 px-4 py-2 text-sm">
                 <DownloadIcon size={16} />
                 <LocalizedText en="Download CV (Indonesian)" id="Unduh CV (Bahasa Indonesia)" />
               </Button>
